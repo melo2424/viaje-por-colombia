@@ -1,6 +1,6 @@
-# Viaje por Colombia y por el Mundo — Landing page
+# Viaje por Colombia y el Mundo — Landing page
 
-Landing page de servicios, agendamiento de asesorías y reconocimiento de marca para la agencia de viajes **Viaje por Colombia y por el Mundo**.
+Landing page de servicios, agendamiento de asesorías y reconocimiento de marca para la agencia de viajes **Viaje por Colombia y el Mundo**.
 
 Sitio estático (HTML, CSS y JavaScript puro), listo para publicar en **GitHub Pages**.
 

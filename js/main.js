@@ -2,10 +2,11 @@
    CONFIGURACIÓN DE LA EMPRESA — cambia estos datos
    ===================================================== */
 const CONFIG = {
-  whatsapp: "573000000000",            // Número con indicativo, sin + ni espacios
-  phoneLabel: "+57 300 000 0000",
-  email: "contacto@viajeporcolombia.com",
-  address: "Villavicencio, Meta",
+  whatsapp: "573105507554",            // Número con indicativo, sin + ni espacios
+  waLabel: "+57 310 550 7554",
+  phoneLabel: "324 264 4829",
+  email: "viajeporcolombiayelmundo@hotmail.com",
+  address: "Villavicencio, Meta, Colombia",
   instagram: "#",
   facebook: "#",
   tiktok: "#",
@@ -31,6 +32,7 @@ document.getElementById("wa-float").href = waLink(
   "Hola, quiero información sobre sus planes de viaje."
 );
 document.getElementById("wa-float").target = "_blank";
+document.getElementById("wa-link").href = document.getElementById("wa-float").href;
 
 /* ---------- Menú móvil ---------- */
 const toggle = document.querySelector(".nav__toggle");

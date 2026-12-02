@@ -122,6 +122,8 @@ p { margin: 0 0 1em; }
 .agenda { display: grid; gap: 3rem; grid-template-columns: 1fr 1.2fr; align-items: start; }
 .contact { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: .9rem; }
 .contact li { display: flex; align-items: center; gap: .8rem; font-weight: 500; }
+.contact a { text-decoration: none; }
+.contact a:hover { color: var(--coral); }
 .form { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: clamp(1.4rem, 3vw, 2.2rem); box-shadow: var(--sombra); display: grid; gap: 1rem; }
 .form__row { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
 .form label { display: grid; gap: .35rem; font-size: .88rem; font-weight: 600; color: var(--azul-osc); }
