@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viaje por Colombia y por el Mundo | Agencia de viajes</title>
+  <meta name="description" content="Planes turísticos por Colombia y el mundo. Tiquetes, hoteles, paquetes y asesoría personalizada. Agenda tu cita con un asesor." />
+  <meta property="og:title" content="Viaje por Colombia y por el Mundo" />
+  <meta property="og:description" content="Tu próximo viaje empieza con una conversación. Agenda tu asesoría." />
+  <meta name="theme-color" content="#0b4f6c" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navegación ===== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Inicio">
+        <img src="assets/logo.svg" alt="" width="40" height="40" />
+        <span class="brand__text">Viaje por Colombia<small>y por el Mundo</small></span>
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#destinos">Destinos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#agendar" class="btn btn--small">Agendar asesoría</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <svg class="hero__route" viewBox="0 0 1200 600" preserveAspectRatio="none">
+          <path d="M-20 480 C 200 380, 380 520, 600 360 S 980 120, 1220 160" />
+        </svg>
+      </div>
+      <div class="container hero__inner">
+        <p class="eyebrow">Agencia de viajes · Colombia y el mundo</p>
+        <h1>Tu próximo viaje empieza con <em>una buena conversación</em>.</h1>
+        <p class="hero__lead">Diseñamos planes a tu medida: desde los Llanos y el Caribe colombiano hasta Europa, Suramérica y el resto del mundo. Tú eliges el destino; nosotros nos encargamos del resto.</p>
+        <div class="hero__cta">
+          <a href="#agendar" class="btn">Agenda tu asesoría gratis</a>
+          <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>Nacional</strong><span>Planes por todo el país</span></li>
+          <li><strong>Internacional</strong><span>Tiquetes y paquetes</span></li>
+          <li><strong>Personalizado</strong><span>Asesor dedicado</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Servicios</p>
+          <h2>Todo lo que tu viaje necesita, en un solo lugar</h2>
+        </header>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M2 16l20-6-20-6 4 6-4 6zm4-6h16"/></svg></div>
+            <h3>Tiquetes aéreos</h3>
+            <p>Vuelos nacionales e internacionales con las mejores tarifas y rutas para tus fechas.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg></div>
+            <h3>Hoteles y alojamiento</h3>
+            <p>Hoteles, hostales y casas vacacionales seleccionados según tu presupuesto y estilo.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg></div>
+            <h3>Paquetes turísticos</h3>
+            <p>Planes todo incluido con transporte, alojamiento, alimentación y actividades.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+            <h3>Viajes internacionales</h3>
+            <p>Asesoría en documentos, visas, seguros de viaje y conexiones para viajar tranquilo.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5s6 2 6 5"/></svg></div>
+            <h3>Grupos y empresas</h3>
+            <p>Excursiones escolares, viajes corporativos, eventos y planes para familias grandes.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>Tours y experiencias</h3>
+            <p>Recorridos guiados, ecoturismo, aventura y experiencias culturales en cada destino.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Destinos ===== -->
+    <section class="section section--alt" id="destinos">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Destinos</p>
+          <h2>Por Colombia y por el mundo</h2>
+          <p class="section__sub">Algunos de los destinos que más nos piden. ¿Tienes otro en mente? Cuéntanos al agendar.</p>
+        </header>
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="nacional">Colombia</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="internacional">Internacional</button>
+        </div>
+        <div class="destinos" data-panel="nacional">
+          <article class="destino" style="--c1:#f4a259;--c2:#bc4b51"><span>Caribe</span><h3>Cartagena y San Andrés</h3></article>
+          <article class="destino" style="--c1:#8cb369;--c2:#2d6a4f"><span>Llanos</span><h3>Villavicencio y Caño Cristales</h3></article>
+          <article class="destino" style="--c1:#5b8e7d;--c2:#1b4332"><span>Eje Cafetero</span><h3>Salento y Valle del Cocora</h3></article>
+          <article class="destino" style="--c1:#6c9bcf;--c2:#0b4f6c"><span>Pacífico</span><h3>Nuquí y Bahía Solano</h3></article>
+        </div>
+        <div class="destinos" data-panel="internacional" hidden>
+          <article class="destino" style="--c1:#e76f51;--c2:#9d0208"><span>Europa</span><h3>España, Italia y Francia</h3></article>
+          <article class="destino" style="--c1:#2a9d8f;--c2:#0b4f6c"><span>Caribe</span><h3>Punta Cana y Aruba</h3></article>
+          <article class="destino" style="--c1:#e9c46a;--c2:#bc6c25"><span>Suramérica</span><h3>Perú, Brasil y Argentina</h3></article>
+          <article class="destino" style="--c1:#9b5de5;--c2:#3a0ca3"><span>Norteamérica</span><h3>México y Estados Unidos</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cómo funciona ===== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2>Viajar con nosotros es así de fácil</h2>
+        </header>
+        <ol class="steps">
+          <li><span class="steps__n">1</span><h3>Agenda tu asesoría</h3><p>Elige día y hora en el formulario. Es gratis y sin compromiso.</p></li>
+          <li><span class="steps__n">2</span><h3>Cuéntanos tu idea</h3><p>Destino, fechas, presupuesto y quiénes viajan. Te escuchamos.</p></li>
+          <li><span class="steps__n">3</span><h3>Recibe tu plan</h3><p>Te enviamos opciones y cotización a la medida de lo que buscas.</p></li>
+          <li><span class="steps__n">4</span><h3>¡Viaja!</h3><p>Reservamos todo y te acompañamos antes, durante y después del viaje.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Nosotros / Marca ===== -->
+    <section class="section section--brand" id="nosotros">
+      <div class="container brand-block">
+        <div>
+          <p class="eyebrow eyebrow--light">Nosotros</p>
+          <h2>Conocemos Colombia. Y queremos mostrarte el mundo.</h2>
+          <p>Somos una agencia de viajes colombiana que cree que cada viaje es una historia. Por eso no vendemos solo tiquetes: armamos experiencias pensadas para ti, con atención cercana de principio a fin.</p>
+          <!-- TODO: completar con la historia real de la empresa, año de fundación, RNT, etc. -->
+        </div>
+        <ul class="values">
+          <li><strong>Atención humana</strong><span>Un asesor real te acompaña en todo el proceso.</span></li>
+          <li><strong>Transparencia</strong><span>Precios claros, sin sorpresas.</span></li>
+          <li><strong>Respaldo</strong><span>Agencia registrada ante el RNT. <!-- TODO: número RNT --></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Agendar ===== -->
+    <section class="section" id="agendar">
+      <div class="container agenda">
+        <div class="agenda__info">
+          <p class="eyebrow">Agendamiento</p>
+          <h2>Agenda tu asesoría de viaje</h2>
+          <p>Completa el formulario y elige el día y la hora que te queden mejor. Al enviarlo se abre WhatsApp con tu solicitud lista para mandarla a un asesor.</p>
+          <ul class="contact">
+            <li><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2"/></svg><span data-config="phoneLabel">+57 300 000 0000</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg><span data-config="email">contacto@viajeporcolombia.com</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-config="address">Villavicencio, Meta</span></li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-agenda" novalidate>
+          <div class="form__row">
+            <label>Nombre completo<input type="text" name="nombre" required autocomplete="name" /></label>
+            <label>Celular / WhatsApp<input type="tel" name="telefono" required autocomplete="tel" inputmode="tel" /></label>
+          </div>
+          <label>Correo electrónico<input type="email" name="correo" autocomplete="email" /></label>
+          <div class="form__row">
+            <label>Servicio
+              <select name="servicio" required>
+                <option value="">Selecciona…</option>
+                <option>Tiquetes aéreos</option>
+                <option>Hoteles y alojamiento</option>
+                <option>Paquete turístico</option>
+                <option>Viaje internacional</option>
+                <option>Grupos y empresas</option>
+                <option>Tours y experiencias</option>
+              </select>
+            </label>
+            <label>Destino de interés<input type="text" name="destino" placeholder="Ej: Cartagena, Europa…" /></label>
+          </div>
+          <div class="form__row">
+            <label>Día de la asesoría<input type="date" name="fecha" required /></label>
+            <label>Hora
+              <select name="hora" required>
+                <option value="">Selecciona…</option>
+              </select>
+            </label>
+          </div>
+          <fieldset class="form__modo">
+            <legend>¿Cómo prefieres la asesoría?</legend>
+            <label><input type="radio" name="modalidad" value="Videollamada" checked /> Videollamada</label>
+            <label><input type="radio" name="modalidad" value="Llamada" /> Llamada</label>
+            <label><input type="radio" name="modalidad" value="Presencial" /> Presencial</label>
+          </fieldset>
+          <label>Cuéntanos más (opcional)<textarea name="mensaje" rows="3" placeholder="Fechas aproximadas, número de viajeros, presupuesto…"></textarea></label>
+          <label class="form__check"><input type="checkbox" name="datos" required /> Acepto el tratamiento de mis datos personales (Ley 1581 de 2012).</label>
+          <p class="form__error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--block">Agendar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="brand brand--light">
+        <img src="assets/logo.svg" alt="" width="36" height="36" />
+        <span class="brand__text">Viaje por Colombia<small>y por el Mundo</small></span>
+      </a>
+      <nav class="footer__social" aria-label="Redes sociales">
+        <a href="#" data-config="instagram" aria-label="Instagram">Instagram</a>
+        <a href="#" data-config="facebook" aria-label="Facebook">Facebook</a>
+        <a href="#" data-config="tiktok" aria-label="TikTok">TikTok</a>
+      </nav>
+      <p class="footer__legal">© <span id="year"></span> Viaje por Colombia y por el Mundo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#" aria-label="Escríbenos por WhatsApp" id="wa-float">
+    <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
